@@ -1,4 +1,16 @@
-# Doom multijoueur dans le navigateur 👹
+# Doom Multiplayer
+
+[Open Doom Multiplayer](https://doom-mael.fly.dev/)
+
+![doom-mp preview](docs/images/retro-games.png)
+
+Create a room, share the URL and start the match once everyone has joined. Up to four players can play on desktop or mobile.
+
+The browser runs Chocolate Doom compiled to WebAssembly with FreeDM game data. A Node.js server serves the files and relays WebSocket messages between players in the same room.
+
+Run `docker build -t doom-web .` followed by `docker run --rm -p 8080:8080 doom-web`. Open http://localhost:8080 to create a room.
+
+## Documentation en français
 
 Un lien, et on joue : le Doom de 1993 (Chocolate Doom compilé en WebAssembly), multijoueur
 jusqu'à 4 joueurs par WebSockets, avec le contenu 100 % libre **FreeDM** (Freedoom deathmatch).
